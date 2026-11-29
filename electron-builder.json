@@ -82,6 +82,10 @@
   "afterPack": "./config/before-sign.cjs",
   "afterSign": "./config/notarize.cjs",
   "mac": {
+    "asarUnpack": [
+      "dist/assets/*.{woff,woff2,ttf}",
+      "node_modules/monaco-editor/{dev,min-maps}/vs/editor/editor.main.js.map"
+    ],
     "icon": "build/icon.icns",
     "target": ["dmg", "zip"],
     "entitlements": "entitlements.mac.plist",
